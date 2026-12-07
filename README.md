@@ -13,10 +13,10 @@ is byte-for-byte what it was. `assets/css/style.css` is the old stylesheet, kept
 
 | Path | Page |
 |---|---|
-| `index.html` | Studio home: hero, **Our games** grid, Dent Collector series, News, Merch, Studio/Contact |
+| `index.html` | Studio home: hero, **Our games** grid with Download now buttons, News, Merch, Studio/Contact |
 | `news/index.html` | Studio news (real updates only; add new posts at the top) |
-| `dent-collector/index.html` | Dent Collector game page (in development) |
-| `void-chomp/index.html` | Void Chomp: Hole Lotta Snacks game page |
+| `dent-collector/index.html` | Dent Collector: Space Shooter game page (live on Google Play) |
+| `void-chomp/index.html` | Void Chomp: Hole Game page (live on Google Play) |
 | `void-chomp/privacy/index.html` | Void Chomp privacy policy (the URL to give Play Console) |
 | `dent-collector/privacy/index.html` | Dent Collector privacy policy (the URL to give Play Console for that game) |
 | `squishy/index.html` | Squishy: Full of Snacks game page |
@@ -29,7 +29,9 @@ is byte-for-byte what it was. `assets/css/style.css` is the old stylesheet, kept
 | `assets/css/style.css` | Old stylesheet, used only by `_template/` |
 | `assets/fonts/` | Self-hosted WOFF2 fonts + OFL licences |
 | `assets/img/` | Favicon, touch icon, game icons |
-| `void-chomp/img/` | Void Chomp screenshots (WebP) |
+| `void-chomp/img/` | Void Chomp screenshots (WebP, from the current Google Play build) |
+| `dent-collector/img/` | Dent Collector screenshots (WebP, landscape) |
+| `assets/css/squishy-status.css` | **One-line switch** for Squishy: "Coming soon" vs "Download now" (see below) |
 | `squishy/img/` | Squishy icon, key art and screenshots (WebP) |
 | `_template/game/` | Copy-me template for a new game page + privacy policy |
 
@@ -75,11 +77,17 @@ already in Play Console keep working.
    `Join the test`, `Get it on Google Play`.
 6. Optionally add the game to the footer links, then commit and push.
 
-## At launch (Void Chomp)
+## Play links and the Squishy launch switch
 
-- In `void-chomp/index.html`, replace the "Coming to Android" `<span class="play-badge">` with a link to
-  `https://play.google.com/store/apps/details?id=com.guinngaming.voidchomp` (instructions are in the HTML comment).
-- Change the home card badge to `Get it on Google Play`.
+- Void Chomp (`com.guinngaming.voidchomp`) and Dent Collector (`com.guinngaming.spaceshooter`) are live: every game card and page has a
+  "Download now" button plus the official Get it on Google Play badge linking to
+  `https://play.google.com/store/apps/details?id=<package>`.
+- Squishy (`com.guinngaming.squishy`) has the same buttons already wired to its Play URL, but hidden. Right now the page shows a disabled
+  "Coming soon" button. **When Squishy is live on Google Play**, open `assets/css/squishy-status.css` and replace the one rule line
+  `.sq-live{display:none!important}` with `.sq-soon{display:none!important}`. That flips every Squishy label, button and badge on the
+  whole site (home, Squishy page, other game pages, news) from "Coming soon" to "Download now / Available now". Then commit and push.
+- Screenshots on the game pages are the uncaptioned frames behind the approved Google Play store screenshots. Refresh them (and the
+  1024x500 feature graphics) whenever the Play listing changes.
 
 ## Still to fill in
 

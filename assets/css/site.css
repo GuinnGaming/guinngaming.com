@@ -384,3 +384,33 @@ footer{background:#07070D;border-top:1px solid var(--line);padding:90px 0 40px}
 .fgrid{grid-template-columns:1.5fr 1fr 1fr 1fr 1fr 1fr;gap:32px}
 @media (max-width:1100px){.fgrid{grid-template-columns:1fr 1fr 1fr}}
 @media (max-width:640px){.fgrid{grid-template-columns:1fr 1fr}}
+
+/* ---- Download buttons (added 2026-12) ---- */
+.btn-lg{padding:18px 30px;font-size:17px}
+.btn-dl svg{width:20px;height:22px;fill:none}
+.btn-dl.btn-lime{box-shadow:0 14px 36px -10px rgba(184,241,58,.7)}
+.btn-off{background:rgba(255,255,255,.1);color:#CFCDDF;border:1px dashed rgba(255,255,255,.28);cursor:not-allowed;box-shadow:none}
+.btn-off:hover{transform:none}
+.btn-off svg{opacity:.55}
+.dl{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.gpb{display:inline-flex;align-items:center;transition:transform .15s}
+.gpb:hover{transform:translateY(-1px)}
+.gpb img{height:58px;width:auto;display:block}
+.status.s-live{color:#10120A;background:var(--lime)}
+.gc-cta{margin-top:22px;position:relative;z-index:2}
+.gc .btn-lg{padding:14px 22px;font-size:15px}
+.gc .gpb img{height:48px}
+.hero .row{align-items:center}
+.rail small .sq-soon,.rail small .sq-live{display:inline}
+/* landscape screenshots (Dent Collector) */
+.strip.wide li{flex:0 0 540px}
+.ph.land{border-radius:26px;padding:8px}
+.ph.land img{aspect-ratio:13/6;border-radius:19px}
+.ph.land::after{display:none}
+@media (max-width:640px){
+ .dl{flex-direction:column;align-items:stretch;width:100%}
+ .dl .btn,.dl .gpb{justify-content:center}
+ .gpb img{height:54px}
+ .strip.wide li{flex-basis:310px}
+ .gc .btn-lg{width:100%}
+}
