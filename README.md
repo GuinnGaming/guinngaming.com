@@ -19,9 +19,9 @@ is byte-for-byte what it was. `assets/css/style.css` is the old stylesheet, kept
 | `void-chomp/index.html` | Void Chomp: Hole Game page (live on Google Play) |
 | `void-chomp/privacy/index.html` | Void Chomp privacy policy (the URL to give Play Console) |
 | `dent-collector/privacy/index.html` | Dent Collector privacy policy (the URL to give Play Console for that game) |
-| `squishy/index.html` | Squishy: Full of Snacks game page |
-| `squishy/privacy/index.html` | Squishy: Full of Snacks privacy policy (the URL to give Play Console for that game) |
-| `pocket-munch/privacy/index.html` | Redirect + note: Pocket Munch was renamed Squishy: Full of Snacks; forwards to `/squishy/privacy/` |
+| `squishy/index.html` | Squishy: Match Three Puzzle game page |
+| `squishy/privacy/index.html` | Squishy: Match Three Puzzle privacy policy (the URL to give Play Console for that game) |
+| `pocket-munch/privacy/index.html` | Redirect + note: Pocket Munch was renamed Squishy: Match Three Puzzle; forwards to `/squishy/privacy/` |
 | `terms/index.html` | Studio Terms of Service (the URL to give Play Console for the trader / app content declaration) |
 | `store/index.html` | Merch Store tab: links out to the Fourthwall shop (guinngaming-shop.fourthwall.com); no JS, no embeds, no trackers |
 | `404.html` | Not-found page (GitHub Pages serves it automatically) |
@@ -40,8 +40,8 @@ is byte-for-byte what it was. `assets/css/style.css` is the old stylesheet, kept
 - Custom domain: `guinngaming.com` (set by the `CNAME` file). DNS is managed at Porkbun.
 - Void Chomp privacy policy (the URL for Play Console): `https://guinngaming.com/void-chomp/privacy/`
 - Dent Collector privacy policy (the URL for that game's Play Console listing): `https://guinngaming.com/dent-collector/privacy/`
-- Squishy: Full of Snacks game page: `https://guinngaming.com/squishy/`
-- Squishy: Full of Snacks privacy policy (the URL for that game's Play Console listing): `https://guinngaming.com/squishy/privacy/` (the old `/pocket-munch/privacy/` URL forwards there)
+- Squishy: Match Three Puzzle game page: `https://guinngaming.com/squishy/`
+- Squishy: Match Three Puzzle privacy policy (the URL for that game's Play Console listing): `https://guinngaming.com/squishy/privacy/` (the old `/pocket-munch/privacy/` URL forwards there)
 - Terms of Service (the URL for Play Console): `https://guinngaming.com/terms/`
 - Pushing to `main` republishes the site automatically.
 
@@ -84,8 +84,8 @@ already in Play Console keep working.
 - Squishy (`com.guinngaming.squishy`) is live on Google Play since December 10, 2026 (version 0.9.5, build 34) and has the same
   "Download now" button and official Get it on Google Play badge, linking to
   `https://play.google.com/store/apps/details?id=com.guinngaming.squishy`. The old one-line "coming soon" switch
-  (`assets/css/squishy-status.css`) and all "Coming soon" markup were removed when it went live. On our website the game is called
-  Squishy: Full of Snacks; on Google Play it is listed as Squishy: Match Three Puzzle.
+  (`assets/css/squishy-status.css`) and all "Coming soon" markup were removed when it went live. Since December 10, 2026 the site uses the game's store name,
+  Squishy: Match Three Puzzle, everywhere (Dut).
 - Screenshots on the game pages are the uncaptioned frames behind the approved Google Play store screenshots. Refresh them (and the
   1024x500 feature graphics) whenever the Play listing changes.
 
