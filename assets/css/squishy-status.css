@@ -1,7 +1,0 @@
-/* SQUISHY LAUNCH SWITCH (one line).
-   Right now Squishy is "coming soon": the grey "Coming soon" button and labels (.sq-soon) show, and the
-   "Download now" button, Google Play badge and "Available now" labels (.sq-live) are hidden.
-   WHEN SQUISHY IS LIVE ON GOOGLE PLAY: replace the single rule line below with
-       .sq-soon{display:none!important}
-   Every page that mentions Squishy loads this file, so that one edit flips the whole site. */
-.sq-live{display:none!important}

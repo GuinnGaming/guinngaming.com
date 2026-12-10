@@ -31,7 +31,6 @@ is byte-for-byte what it was. `assets/css/style.css` is the old stylesheet, kept
 | `assets/img/` | Favicon, touch icon, game icons |
 | `void-chomp/img/` | Void Chomp screenshots (WebP, from the current Google Play build) |
 | `dent-collector/img/` | Dent Collector screenshots (WebP, landscape) |
-| `assets/css/squishy-status.css` | **One-line switch** for Squishy: "Coming soon" vs "Download now" (see below) |
 | `squishy/img/` | Squishy icon, key art and screenshots (WebP) |
 | `_template/game/` | Copy-me template for a new game page + privacy policy |
 
@@ -77,15 +76,16 @@ already in Play Console keep working.
    `Join the test`, `Get it on Google Play`.
 6. Optionally add the game to the footer links, then commit and push.
 
-## Play links and the Squishy launch switch
+## Play links
 
 - Void Chomp (`com.guinngaming.voidchomp`) and Dent Collector (`com.guinngaming.spaceshooter`) are live: every game card and page has a
   "Download now" button plus the official Get it on Google Play badge linking to
   `https://play.google.com/store/apps/details?id=<package>`.
-- Squishy (`com.guinngaming.squishy`) has the same buttons already wired to its Play URL, but hidden. Right now the page shows a disabled
-  "Coming soon" button. **When Squishy is live on Google Play**, open `assets/css/squishy-status.css` and replace the one rule line
-  `.sq-live{display:none!important}` with `.sq-soon{display:none!important}`. That flips every Squishy label, button and badge on the
-  whole site (home, Squishy page, other game pages, news) from "Coming soon" to "Download now / Available now". Then commit and push.
+- Squishy (`com.guinngaming.squishy`) is live on Google Play since December 10, 2026 (version 0.9.5, build 34) and has the same
+  "Download now" button and official Get it on Google Play badge, linking to
+  `https://play.google.com/store/apps/details?id=com.guinngaming.squishy`. The old one-line "coming soon" switch
+  (`assets/css/squishy-status.css`) and all "Coming soon" markup were removed when it went live. On our website the game is called
+  Squishy: Full of Snacks; on Google Play it is listed as Squishy: Match Three Puzzle.
 - Screenshots on the game pages are the uncaptioned frames behind the approved Google Play store screenshots. Refresh them (and the
   1024x500 feature graphics) whenever the Play listing changes.
 
