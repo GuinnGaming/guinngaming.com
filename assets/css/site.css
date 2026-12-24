@@ -413,3 +413,18 @@ footer{background:#07070D;border-top:1px solid var(--line);padding:90px 0 40px}
  .strip.wide li{flex-basis:310px}
  .gc .btn-lg{width:100%}
 }
+
+/* Game trailers (Dec 24, 2026) */
+.trailer{margin:0 auto;border-radius:28px;padding:10px;background:linear-gradient(160deg,#2b2b40,#0d0d16);box-shadow:0 40px 80px -30px rgba(0,0,0,.85),inset 0 0 0 1px rgba(255,255,255,.12)}
+.trailer video{display:block;width:100%;height:auto;border-radius:19px;background:#000}
+.trailer.portrait{max-width:380px;border-radius:36px;padding:9px}
+.trailer.portrait video{border-radius:27px;aspect-ratio:9/16}
+.trailer.land{max-width:1040px}
+.trailer.land video{aspect-ratio:16/9}
+.soon-badge{display:inline-flex;flex-direction:column;gap:5px;padding:14px 24px;border-radius:16px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06)}
+.soon-badge small{font:600 11.5px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.soon-badge strong{font:800 20px/1.1 var(--display);color:var(--text)}
+.gc.ck{background:linear-gradient(180deg,#1d2340,#141826)}
+.gc.gb{background:linear-gradient(180deg,#261545,#16122a)}
+.hero-rail{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+@media (max-width:640px){.trailer{border-radius:22px;padding:7px}.trailer video{border-radius:15px}.trailer.portrait{max-width:320px;border-radius:28px}.trailer.portrait video{border-radius:21px}}
