@@ -29,27 +29,28 @@
 </div></header>
 <main id="main">
 <section class="hero" aria-labelledby="hero-h">
- <div class="wrap hero-in">
+ <div class="wrap hero-in" id="hero-in">
   <div>
-   <span class="chip"><span class="dot"></span>Closed testing · Coming soon to Google Play</span>
+   <span class="chip" id="hero-chip"><span class="dot"></span>Closed testing · Coming soon to Google Play</span>
    <h1 id="hero-h">Defend the<br><span class="hl">Keep.</span></h1>
-   <p class="lede">Build towers, crew your kingdom and fight beside your defenses as the ruler. <strong>Crewkeep: Tower Defense</strong> is in closed testing now.</p>
-   <div class="row"><a class="btn btn-lime btn-lg" href="crewkeep/#trailer">Watch the trailer →</a><a class="btn btn-ghost" href="crewkeep/">Explore Crewkeep →</a></div>
-   <ul class="meta"><li>Free to play</li><li>Android</li><li>Closed testing now</li></ul>
+   <p class="lede" id="hero-lede">Build towers, crew your kingdom and fight beside your defenses as the ruler. <strong>Crewkeep: Tower Defense</strong> is in closed testing now.</p>
+   <div class="row" id="hero-cta"><button type="button" class="btn btn-lime btn-lg" data-trailer="crewkeep"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><span>Watch trailer</span></button><a class="btn btn-ghost" id="hero-explore" href="crewkeep/">Explore Crewkeep →</a></div>
+   <ul class="meta" id="hero-meta"><li>Free to play</li><li>Android</li><li>Closed testing now</li></ul>
   </div>
-  <div class="hero-art" aria-hidden="true">
+  <div class="hero-art" id="hero-art" aria-hidden="true">
    <img class="icon-big" src="crewkeep/img/icon.webp" width="512" height="512" alt="" fetchpriority="high">
    <div class="ph p1"><img src="crewkeep/img/shot-rescue.webp" width="720" height="1280" alt=""></div>
    <div class="ph p2"><img src="crewkeep/img/shot-towers.webp" width="720" height="1280" alt="" loading="lazy"></div>
   </div>
  </div>
- <ul class="wrap hero-rail" aria-label="Our games">
- <li><a class="rail" href="crewkeep/"><img src="crewkeep/img/icon.webp" width="52" height="52" alt=""><span><b>Crewkeep: Tower Defense</b><small>Closed testing · Coming soon</small></span></a></li>
- <li><a class="rail" href="void-chomp/"><img src="assets/img/void-chomp-icon.webp" width="52" height="52" alt=""><span><b>Void Chomp</b><small>Available now · Google Play</small></span></a></li>
- <li><a class="rail" href="dent-collector/"><img src="assets/img/dent-collector-icon.webp" width="52" height="52" alt=""><span><b>Dent Collector</b><small>Available now · Google Play</small></span></a></li>
- <li><a class="rail" href="squishy/"><img src="squishy/img/icon.webp" width="52" height="52" alt=""><span><b>Squishy: Match Three Puzzle</b><small>Available now · Google Play</small></span></a></li>
- <li><a class="rail" href="glurbchop/"><img src="glurbchop/img/icon.webp" width="52" height="52" alt=""><span><b>Glurbchop: Alien Fruit Slicer</b><small>Coming soon · Google Play</small></span></a></li>
+ <div class="wrap hero-rail-wrap"><p class="rail-hint" id="rail-hint">Pick a game to preview it above</p><ul class="hero-rail" aria-label="Preview our games">
+ <li><button type="button" class="rail" data-game="crewkeep" aria-pressed="true" aria-controls="hero-in"><img src="crewkeep/img/icon.webp" width="52" height="52" alt=""><span><b>Crewkeep: Tower Defense</b><small>Closed testing · Coming soon</small></span></button></li>
+ <li><button type="button" class="rail" data-game="void-chomp" aria-pressed="false" aria-controls="hero-in"><img src="assets/img/void-chomp-icon.webp" width="52" height="52" alt=""><span><b>Void Chomp</b><small>Available now · Google Play</small></span></button></li>
+ <li><button type="button" class="rail" data-game="dent-collector" aria-pressed="false" aria-controls="hero-in"><img src="assets/img/dent-collector-icon.webp" width="52" height="52" alt=""><span><b>Dent Collector</b><small>Available now · Google Play</small></span></button></li>
+ <li><button type="button" class="rail" data-game="squishy" aria-pressed="false" aria-controls="hero-in"><img src="squishy/img/icon.webp" width="52" height="52" alt=""><span><b>Squishy: Match Three Puzzle</b><small>Available now · Google Play</small></span></button></li>
+ <li><button type="button" class="rail" data-game="glurbchop" aria-pressed="false" aria-controls="hero-in"><img src="glurbchop/img/icon.webp" width="52" height="52" alt=""><span><b>Glurbchop: Alien Fruit Slicer</b><small>Coming soon · Google Play</small></span></button></li>
 </ul>
+</div>
 </section>
 
 <section class="strip-words" aria-label="What we stand for"><ul><li>Fair to play</li><li>Easy to pick up</li><li>Made with care</li><li>Small studio, big appetite</li></ul></section>
@@ -62,28 +63,28 @@
    <div class="gc-art"><img src="crewkeep/img/feature.webp" width="1024" height="500" alt="Crewkeep: Tower Defense key art: the CREWKEEP logo above a castle, with the king, a huntress and colorful villagers" loading="lazy"></div>
    <div class="gc-body"><img class="gc-icon" src="crewkeep/img/icon.webp" width="88" height="88" alt="" loading="lazy"><div class="gc-txt"><span class="status s-soon">Closed testing · Coming soon to Google Play</span><h3><a href="crewkeep/">Crewkeep: Tower Defense</a></h3>
    <p>Build towers, crew your kingdom and defend the castle from waves of raiders. Fight beside your towers as the ruler, rescue villagers and grow a small keep into a busy kingdom.</p></div>
-   <div class="gc-cta"><a class="btn btn-ghost" href="crewkeep/#trailer">Watch the trailer →</a></div>
+   <div class="gc-cta"><button type="button" class="btn btn-ghost" data-trailer="crewkeep"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><span>Watch trailer</span></button></div>
    <div class="gc-foot"><ul class="tags" aria-label="Tags"><li>Strategy</li><li>Tower defense</li><li>Android</li></ul><span class="lnk" aria-hidden="true">View game →</span></div></div>
   </article>
   <article class="gc vc">
    <div class="gc-art"><img src="void-chomp/img/feature.webp" width="1024" height="500" alt="Void Chomp key art: the yellow and green Void Chomp logo beside a purple monster mouth swallowing a taxi, a watermelon slice and donuts at sunset" loading="lazy"></div>
    <div class="gc-body"><img class="gc-icon" src="assets/img/void-chomp-icon.webp" width="88" height="88" alt="" loading="lazy"><div class="gc-txt"><span class="status s-live">Available now · Google Play</span><h3><a href="void-chomp/">Void Chomp: Hole Game</a></h3>
    <p>Slide your hungry void across snack-filled boards, chain combos and grow big enough to swallow the giant goal snacks before the clock runs out.</p></div>
-   <div class="gc-cta"><div class="dl"><a class="btn btn-lime btn-lg btn-dl" href="https://play.google.com/store/apps/details?id=com.guinngaming.voidchomp" rel="noopener" aria-label="Download Void Chomp now on Google Play"><svg viewBox="0 0 26 28" aria-hidden="true"><path d="M1 1l13 13L1 27c-.6-.3-1-1-1-1.8V2.8C0 2 .4 1.3 1 1z" fill="#00D7FE"/><path d="M18.5 9.5L14 14 1 1c.3-.2.7-.2 1.1 0z" fill="#00F076"/><path d="M18.5 18.5L2.1 27.9c-.4.2-.8.2-1.1 0L14 14z" fill="#FF3A44"/><path d="M24 11.6c1.3.8 1.3 2.1 0 2.9l-5.5 3.9L14 14l4.5-4.5z" fill="#FFD400"/></svg><span>Download now</span></a><a class="gpb" href="https://play.google.com/store/apps/details?id=com.guinngaming.voidchomp" rel="noopener"><img src="assets/img/google-play-badge.png" width="564" height="168" alt="Get it on Google Play" loading="lazy"></a></div></div>
+   <div class="gc-cta"><div class="dl"><a class="btn btn-lime btn-lg btn-dl" href="https://play.google.com/store/apps/details?id=com.guinngaming.voidchomp" rel="noopener" aria-label="Download Void Chomp now on Google Play"><svg viewBox="0 0 26 28" aria-hidden="true"><path d="M1 1l13 13L1 27c-.6-.3-1-1-1-1.8V2.8C0 2 .4 1.3 1 1z" fill="#00D7FE"/><path d="M18.5 9.5L14 14 1 1c.3-.2.7-.2 1.1 0z" fill="#00F076"/><path d="M18.5 18.5L2.1 27.9c-.4.2-.8.2-1.1 0L14 14z" fill="#FF3A44"/><path d="M24 11.6c1.3.8 1.3 2.1 0 2.9l-5.5 3.9L14 14l4.5-4.5z" fill="#FFD400"/></svg><span>Download now</span></a><a class="gpb" href="https://play.google.com/store/apps/details?id=com.guinngaming.voidchomp" rel="noopener"><img src="assets/img/google-play-badge.png" width="564" height="168" alt="Get it on Google Play" loading="lazy"></a></div><button type="button" class="btn btn-ghost btn-trailer" data-trailer="void-chomp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><span>Watch trailer</span></button></div>
    <div class="gc-foot"><ul class="tags" aria-label="Tags"><li>Arcade</li><li>Casual</li><li>Android</li></ul><span class="lnk" aria-hidden="true">View game →</span></div></div>
   </article>
   <article class="gc sq">
    <div class="gc-art"><img src="squishy/img/feature.webp" width="1024" height="500" alt="Squishy: Match Three Puzzle key art: the Squishy wordmark beside a smiling translucent blue belly full of cookies, fruit and sweets" loading="lazy"></div>
    <div class="gc-body"><img class="gc-icon" src="squishy/img/icon.webp" width="88" height="88" alt="" loading="lazy"><div class="gc-txt"><span class="status s-live">Available now · Google Play</span><h3><a href="squishy/">Squishy: Match Three Puzzle</a></h3>
    <p>Squish snacks in a wobbly belly. Drag, match three or more, chain combos and keep your Squishy happy.</p></div>
-   <div class="gc-cta"><div class="dl"><a class="btn btn-lime btn-lg btn-dl" href="https://play.google.com/store/apps/details?id=com.guinngaming.squishy" rel="noopener" aria-label="Download Squishy: Match Three Puzzle now on Google Play"><svg viewBox="0 0 26 28" aria-hidden="true"><path d="M1 1l13 13L1 27c-.6-.3-1-1-1-1.8V2.8C0 2 .4 1.3 1 1z" fill="#00D7FE"/><path d="M18.5 9.5L14 14 1 1c.3-.2.7-.2 1.1 0z" fill="#00F076"/><path d="M18.5 18.5L2.1 27.9c-.4.2-.8.2-1.1 0L14 14z" fill="#FF3A44"/><path d="M24 11.6c1.3.8 1.3 2.1 0 2.9l-5.5 3.9L14 14l4.5-4.5z" fill="#FFD400"/></svg><span>Download now</span></a><a class="gpb" href="https://play.google.com/store/apps/details?id=com.guinngaming.squishy" rel="noopener"><img src="assets/img/google-play-badge.png" width="564" height="168" alt="Get it on Google Play" loading="lazy"></a></div></div>
+   <div class="gc-cta"><div class="dl"><a class="btn btn-lime btn-lg btn-dl" href="https://play.google.com/store/apps/details?id=com.guinngaming.squishy" rel="noopener" aria-label="Download Squishy: Match Three Puzzle now on Google Play"><svg viewBox="0 0 26 28" aria-hidden="true"><path d="M1 1l13 13L1 27c-.6-.3-1-1-1-1.8V2.8C0 2 .4 1.3 1 1z" fill="#00D7FE"/><path d="M18.5 9.5L14 14 1 1c.3-.2.7-.2 1.1 0z" fill="#00F076"/><path d="M18.5 18.5L2.1 27.9c-.4.2-.8.2-1.1 0L14 14z" fill="#FF3A44"/><path d="M24 11.6c1.3.8 1.3 2.1 0 2.9l-5.5 3.9L14 14l4.5-4.5z" fill="#FFD400"/></svg><span>Download now</span></a><a class="gpb" href="https://play.google.com/store/apps/details?id=com.guinngaming.squishy" rel="noopener"><img src="assets/img/google-play-badge.png" width="564" height="168" alt="Get it on Google Play" loading="lazy"></a></div><button type="button" class="btn btn-ghost btn-trailer" data-trailer="squishy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><span>Watch trailer</span></button></div>
    <div class="gc-foot"><ul class="tags" aria-label="Tags"><li>Puzzle</li><li>Match-3</li><li>Android</li></ul><span class="lnk" aria-hidden="true">View game →</span></div></div>
   </article>
   <article class="gc dc">
    <div class="gc-art"><img src="assets/img/dent-collector-feature.webp" width="1024" height="500" alt="Dent Collector key art: a grey and lime starfighter flying through space under the Dent Collector logo" loading="lazy"></div>
    <div class="gc-body"><img class="gc-icon" src="assets/img/dent-collector-icon.webp" width="88" height="88" alt="" loading="lazy"><div class="gc-txt"><span class="status s-live">Available now · Google Play</span><h3><a href="dent-collector/">Dent Collector: Space Shooter</a></h3>
    <p>Pilot the Lucky Dent with Captain Dash and his scrappy crew. Blast space slime across a 100-level campaign, unlock 20 weapons and 25 ships, and bring the ship home with a few new dents.</p></div>
-   <div class="gc-cta"><div class="dl"><a class="btn btn-lime btn-lg btn-dl" href="https://play.google.com/store/apps/details?id=com.guinngaming.spaceshooter" rel="noopener" aria-label="Download Dent Collector now on Google Play"><svg viewBox="0 0 26 28" aria-hidden="true"><path d="M1 1l13 13L1 27c-.6-.3-1-1-1-1.8V2.8C0 2 .4 1.3 1 1z" fill="#00D7FE"/><path d="M18.5 9.5L14 14 1 1c.3-.2.7-.2 1.1 0z" fill="#00F076"/><path d="M18.5 18.5L2.1 27.9c-.4.2-.8.2-1.1 0L14 14z" fill="#FF3A44"/><path d="M24 11.6c1.3.8 1.3 2.1 0 2.9l-5.5 3.9L14 14l4.5-4.5z" fill="#FFD400"/></svg><span>Download now</span></a><a class="gpb" href="https://play.google.com/store/apps/details?id=com.guinngaming.spaceshooter" rel="noopener"><img src="assets/img/google-play-badge.png" width="564" height="168" alt="Get it on Google Play" loading="lazy"></a></div></div>
+   <div class="gc-cta"><div class="dl"><a class="btn btn-lime btn-lg btn-dl" href="https://play.google.com/store/apps/details?id=com.guinngaming.spaceshooter" rel="noopener" aria-label="Download Dent Collector now on Google Play"><svg viewBox="0 0 26 28" aria-hidden="true"><path d="M1 1l13 13L1 27c-.6-.3-1-1-1-1.8V2.8C0 2 .4 1.3 1 1z" fill="#00D7FE"/><path d="M18.5 9.5L14 14 1 1c.3-.2.7-.2 1.1 0z" fill="#00F076"/><path d="M18.5 18.5L2.1 27.9c-.4.2-.8.2-1.1 0L14 14z" fill="#FF3A44"/><path d="M24 11.6c1.3.8 1.3 2.1 0 2.9l-5.5 3.9L14 14l4.5-4.5z" fill="#FFD400"/></svg><span>Download now</span></a><a class="gpb" href="https://play.google.com/store/apps/details?id=com.guinngaming.spaceshooter" rel="noopener"><img src="assets/img/google-play-badge.png" width="564" height="168" alt="Get it on Google Play" loading="lazy"></a></div><button type="button" class="btn btn-ghost btn-trailer" data-trailer="dent-collector"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg><span>Watch trailer</span></button></div>
    <div class="gc-foot"><ul class="tags" aria-label="Tags"><li>Shooter</li><li>Sci-fi</li><li>Android</li></ul><span class="lnk" aria-hidden="true">View game →</span></div></div>
   </article>
   <article class="gc gb">
@@ -99,10 +100,51 @@
 <section class="sec" aria-labelledby="news-h"><div class="wrap">
  <div class="sec-head"><div><span class="eyebrow">Studio news</span><h2 id="news-h">Fresh from the den.</h2></div><a class="lnk" href="news/">All news →</a></div>
  <div class="ncards">
+  <article class="nc"><div class="nc-art"><img src="crewkeep/img/shot-kingdom.webp" width="720" height="1280" alt="" loading="lazy" style="object-position:50% 35%"></div><div class="nc-b"><span class="ntag" style="--c:var(--sun)">Crewkeep</span><time datetime="2026-12-24">December 24, 2026</time><h3><a href="news/#crewkeep-closed-testing">Crewkeep: Tower Defense enters closed testing</a></h3><p>Our tower defense game is in Google Play closed testing, a balance pass is underway, and the trailer is live on this site.</p></div></article>
+  <article class="nc"><div class="nc-art"><img src="glurbchop/img/feature.webp" width="1024" height="500" alt="" loading="lazy"></div><div class="nc-b"><span class="ntag" style="--c:var(--violet2)">Glurbchop</span><time datetime="2026-12-24">December 24, 2026</time><h3><a href="news/#glurbchop-first-look">Glurbchop: Alien Fruit Slicer &mdash; first look</a></h3><p>A first look at our upcoming sci-fi comedy fruit slicer for ages 13+. Key art revealed, gameplay in development.</p></div></article>
   <article class="nc"><div class="nc-art"><img src="squishy/img/shot-pop.webp" width="720" height="1280" alt="" loading="lazy" style="object-position:50% 40%"></div><div class="nc-b"><span class="ntag" style="--c:var(--pink)">Squishy</span><time datetime="2026-12-10">December 10, 2026</time><h3><a href="news/#squishy-live">Squishy: Match Three Puzzle is on Google Play</a></h3><p>Poke and slosh the wobbly belly, match three or more snacks and chain combos. Free on Android.</p></div></article>
-  <article class="nc"><div class="nc-art"><img src="void-chomp/img/shot-weekly.webp" width="720" height="1280" alt="" loading="lazy" style="object-position:50% 20%"></div><div class="nc-b"><span class="ntag" style="--c:var(--lime)">Void Chomp</span><time>Available now</time><h3><a href="news/#void-chomp-live">Void Chomp is on Google Play</a></h3><p>Download the free arcade game on Android, with weekly challenges, the Monster Den and more.</p></div></article>
-  <article class="nc"><div class="nc-art"><img src="dent-collector/img/shot-contract.webp" width="1560" height="720" alt="" loading="lazy"></div><div class="nc-b"><span class="ntag" style="--c:var(--sky)">Dent Collector</span><time>Available now</time><h3><a href="news/#dent-collector-live">Dent Collector is on Google Play</a></h3><p>Pilot the Lucky Dent. Our space shooter is free on Android.</p></div></article>
  </div>
+</div></section>
+
+<section class="sec waitlist" id="waitlist" aria-labelledby="wl-h"><div class="wrap wl-in">
+ <div class="wl-copy"><span class="eyebrow" style="color:var(--lime)">Closed testing &amp; launch list</span><h2 id="wl-h">Be first<br>to play.</h2>
+  <p class="big">Want to help test <strong>Crewkeep: Tower Defense</strong> before launch, or hear the moment <strong>Glurbchop</strong> lands on Google Play? Join the list and we'll email you when there's news.</p>
+  <ul class="wl-points"><li>Pick the games you care about</li><li>We only use your email to contact you about these games</li><li>No cookies, no trackers, no spam</li></ul>
+  <div class="wl-optin"><b>Already want to test Crewkeep?</b><span>The Google Play closed-testing opt-in link turns on once Google finishes reviewing the app: <a href="https://play.google.com/apps/testing/com.crewkeep.towerdefense" target="_blank" rel="noopener">play.google.com/apps/testing/com.crewkeep.towerdefense</a></span></div>
+ </div>
+ <form class="wl-form" id="waitlist-form" novalidate>
+   <fieldset><legend>Which games?</legend>
+    <label class="wl-check"><input type="checkbox" name="games" value="Crewkeep: Tower Defense closed testing" checked><span><img src="crewkeep/img/icon.webp" width="40" height="40" alt="" loading="lazy"><b>Crewkeep: Tower Defense</b><small>Closed testing</small></span></label>
+    <label class="wl-check"><input type="checkbox" name="games" value="Glurbchop: Alien Fruit Slicer launch"><span><img src="glurbchop/img/icon.webp" width="40" height="40" alt="" loading="lazy"><b>Glurbchop: Alien Fruit Slicer</b><small>Launch news</small></span></label>
+    <label class="wl-check"><input type="checkbox" name="games" value="All future GuinnGaming releases"><span><img src="assets/img/gg-mark.png" width="40" height="40" alt="" loading="lazy"><b>All future GuinnGaming releases</b><small>Every new game</small></span></label>
+   </fieldset>
+   <label class="wl-field" for="wl-email">Your Google Play email</label>
+   <input id="wl-email" name="email" type="email" inputmode="email" autocomplete="email" required placeholder="you@example.com" aria-describedby="wl-err">
+   <label class="wl-field" for="wl-note">Note <span>(optional)</span></label>
+   <textarea id="wl-note" name="note" rows="2" maxlength="400" placeholder="Android phone model, questions, anything else"></textarea>
+   <p class="wl-err" id="wl-err" role="alert" hidden></p>
+   <button class="btn btn-lime btn-lg" type="submit">Join the list &rarr;</button>
+   <p class="wl-fine">Submitting opens your email app with a ready-to-send request to GuinnGaming87@gmail.com, or lets you copy it. This website sets no cookies and uses no analytics or ad trackers.</p>
+   <div class="wl-done" id="wl-done" hidden tabindex="-1" aria-live="polite"></div>
+  </form>
+</div></section>
+
+<section class="sec alt community" id="community" aria-labelledby="com-h"><div class="wrap">
+ <div class="sec-head"><div><span class="eyebrow">Community</span><h2 id="com-h">Join the community.</h2></div><p>Follow along for trailers, sneak peeks and updates, and tell us what you think of our games.</p></div>
+ <ul class="miles" aria-label="Studio milestones">
+  <li><b>3</b><span>games live on Google Play</span><small>Void Chomp, Dent Collector, Squishy</small></li>
+  <li><b>1</b><span>game in closed testing</span><small>Crewkeep: Tower Defense</small></li>
+  <li><b>1</b><span>game in development</span><small>Glurbchop: Alien Fruit Slicer</small></li>
+  <li><b>100%</b><span>fair-to-play commitment</span><small>Every level beatable without paying</small></li>
+ </ul>
+ <div class="hub">
+  <a class="hub-card" style="--c:#fff" href="https://x.com/GuinnGaming" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 2.5h3.3l-7.2 8.2 8.5 10.8h-6.6l-5.2-6.7-6 6.7H1.3l7.7-8.8L.9 2.5h6.8l4.7 6.1zm-1.2 17.1h1.8L6.6 4.3H4.6z"/></svg></i><b>X</b><small>@GuinnGaming</small></a>
+  <a class="hub-card" style="--c:#FF4E45" href="https://www.youtube.com/@GuinnGaming" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15V9l5.8 3z"/></svg></i><b>YouTube</b><small>@GuinnGaming</small></a>
+  <a class="hub-card" style="--c:#25F4EE" href="https://www.tiktok.com/@guinngaming" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.4 6.4 0 1 0 5.4 6.3V8.6a8.1 8.1 0 0 0 4.6 1.4V6.6A4.7 4.7 0 0 1 16.6 2z"/></svg></i><b>TikTok</b><small>@guinngaming</small></a>
+  <a class="hub-card" style="--c:var(--lime)" href="https://play.google.com/store/apps/developer?id=GuinnGaming" target="_blank" rel="noopener"><i><svg viewBox="0 0 26 28" aria-hidden="true"><path d="M1 1l13 13L1 27c-.6-.3-1-1-1-1.8V2.8C0 2 .4 1.3 1 1z" fill="#00D7FE"/><path d="M18.5 9.5L14 14 1 1c.3-.2.7-.2 1.1 0z" fill="#00F076"/><path d="M18.5 18.5L2.1 27.9c-.4.2-.8.2-1.1 0L14 14z" fill="#FF3A44"/><path d="M24 11.6c1.3.8 1.3 2.1 0 2.9l-5.5 3.9L14 14l4.5-4.5z" fill="#FFD400"/></svg></i><b>Google Play</b><small>All our games</small></a>
+ </div>
+ <div class="review-cta"><div><b>Playing one of our games?</b><span>A quick rating or review on Google Play helps a small studio more than you think.</span></div>
+  <div class="review-links"><a class="btn btn-ghost btn-sm" href="https://play.google.com/store/apps/details?id=com.guinngaming.voidchomp" target="_blank" rel="noopener">Review Void Chomp</a><a class="btn btn-ghost btn-sm" href="https://play.google.com/store/apps/details?id=com.guinngaming.spaceshooter" target="_blank" rel="noopener">Review Dent Collector</a><a class="btn btn-ghost btn-sm" href="https://play.google.com/store/apps/details?id=com.guinngaming.squishy" target="_blank" rel="noopener">Review Squishy</a><a class="btn btn-lime btn-sm" href="mailto:GuinnGaming87@gmail.com?subject=Feedback%20for%20GuinnGaming">Send feedback &rarr;</a></div></div>
 </div></section>
 
 <section class="merch" aria-labelledby="merch-h"><div class="wrap merch-in">
@@ -115,14 +157,14 @@
 
 <section class="sec" id="studio" aria-labelledby="studio-h"><div class="wrap studio-in">
  <div><span class="eyebrow">The studio</span><h2 id="studio-h">A small studio that plays fair.</h2>
-  <p class="big">GuinnGaming is an independent game studio run by Dustian Guinn. We build colorful, easy-to-pick-up games that are fair to play.</p>
+  <p class="big">GuinnGaming LLC is an independent game studio founded by Dustian Guinn in West Virginia. We build colorful, easy-to-pick-up games that are fair to play.</p>
   <ul class="pillars">
    <li><i aria-hidden="true">01</i><b>Fair to play</b><span>Every level can be beaten without paying.</span></li>
    <li><i aria-hidden="true">02</i><b>Easy to pick up</b><span>Simple one-finger controls you get in seconds.</span></li>
    <li><i aria-hidden="true">03</i><b>Respectful of your privacy</b><span>Each game has a plain-language privacy policy, and this website sets no cookies.</span></li>
   </ul></div>
  <div class="cta-card" id="contact"><span class="eyebrow">Contact</span><h3>Questions, bugs or press?</h3><p>We read every email, and we love hearing from players.</p>
-  <a class="btn btn-dark" href="mailto:GuinnGaming87@gmail.com">Email us →</a><a class="mail" href="mailto:GuinnGaming87@gmail.com">GuinnGaming87@gmail.com</a></div>
+  <a class="btn btn-dark" href="mailto:GuinnGaming87@gmail.com">Email us →</a><a class="mail" href="mailto:GuinnGaming87@gmail.com">GuinnGaming87@gmail.com</a><a class="lnk press-lnk" href="press/">Creator &amp; press kit →</a></div>
 </div></section>
 </main>
 <footer><div class="wrap">
@@ -131,13 +173,21 @@
   <p>An independent game studio making colorful, fair-to-play games. Small studio, big appetite.</p>
   <div class="soc"><a class="icon-btn" href="https://x.com/GuinnGaming" target="_blank" rel="noopener" aria-label="GuinnGaming on X (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 2.5h3.3l-7.2 8.2 8.5 10.8h-6.6l-5.2-6.7-6 6.7H1.3l7.7-8.8L.9 2.5h6.8l4.7 6.1zm-1.2 17.1h1.8L6.6 4.3H4.6z"/></svg></a><a class="icon-btn" href="https://www.youtube.com/@GuinnGaming" target="_blank" rel="noopener" aria-label="GuinnGaming on YouTube (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15V9l5.8 3z"/></svg></a><a class="icon-btn" href="https://www.tiktok.com/@guinngaming" target="_blank" rel="noopener" aria-label="GuinnGaming on TikTok (opens in a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.4 6.4 0 1 0 5.4 6.3V8.6a8.1 8.1 0 0 0 4.6 1.4V6.6A4.7 4.7 0 0 1 16.6 2z"/></svg></a></div></div>
  <nav aria-label="Footer games"><h2>Games</h2><ul><li><a href="crewkeep/">Crewkeep: Tower Defense</a></li><li><a href="void-chomp/">Void Chomp</a></li><li><a href="squishy/">Squishy: Match Three Puzzle</a></li><li><a href="dent-collector/">Dent Collector</a></li><li><a href="glurbchop/">Glurbchop: Alien Fruit Slicer</a></li></ul></nav>
- <nav aria-label="Footer studio"><h2>Studio</h2><ul><li><a href="news/">News</a></li><li><a href="#studio">About</a></li><li><a href="store/">Merch store</a></li></ul></nav>
+ <nav aria-label="Footer studio"><h2>Studio</h2><ul><li><a href="news/">News</a></li><li><a href="#studio">About</a></li><li><a href="store/">Merch store</a></li><li><a href="press/">Press kit</a></li></ul></nav>
  <nav aria-label="Footer follow"><h2>Follow</h2><ul><li><a href="https://x.com/GuinnGaming" target="_blank" rel="noopener">X @GuinnGaming</a></li><li><a href="https://www.youtube.com/@GuinnGaming" target="_blank" rel="noopener">YouTube @GuinnGaming</a></li><li><a href="https://www.tiktok.com/@guinngaming" target="_blank" rel="noopener">TikTok @guinngaming</a></li></ul></nav>
  <nav aria-label="Footer contact"><h2>Contact</h2><ul><li><a href="mailto:GuinnGaming87@gmail.com">GuinnGaming87@gmail.com</a></li><li><a href="#contact">Help, bugs &amp; press</a></li></ul></nav>
  <nav aria-label="Footer legal"><h2>Legal</h2><ul><li><a href="void-chomp/privacy/">Void Chomp privacy</a></li><li><a href="squishy/privacy/">Squishy privacy</a></li><li><a href="dent-collector/privacy/">Dent Collector privacy</a></li><li><a href="crewkeep/privacy/">Crewkeep privacy</a></li><li><a href="glurbchop/privacy/">Glurbchop privacy</a></li><li><a href="terms/">Terms of Service</a></li></ul></nav>
 </div>
 <p class="fbig" aria-hidden="true">Small studio,<br>big appetite.</p>
-<div class="flegal"><span>&copy; 2026 GuinnGaming</span><span>This website sets no cookies and uses no analytics or ad trackers.</span></div>
+<div class="flegal"><span>&copy; 2026 GuinnGaming LLC</span><span>This website sets no cookies and uses no analytics or ad trackers.</span></div>
 </div></footer>
+<dialog class="tmodal" id="trailer-modal" aria-labelledby="tmodal-title">
+ <div class="tmodal-in">
+  <div class="tmodal-head"><h2 id="tmodal-title">Trailer</h2><button type="button" class="tmodal-close" id="tmodal-close" aria-label="Close trailer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg></button></div>
+  <div class="tmodal-video portrait" id="tmodal-frame"><video id="tmodal-video" controls playsinline preload="none"></video></div>
+  <p class="tmodal-foot"><a class="lnk" id="tmodal-link" href="crewkeep/">Explore the game &rarr;</a></p>
+ </div>
+</dialog>
+<script src="assets/js/site.js" defer></script>
 </body>
 </html>
