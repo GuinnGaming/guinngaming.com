@@ -128,7 +128,7 @@
   /* ---------- Trailer lightbox ---------- */
   var TRAILERS = {
     'crewkeep': { title: 'Crewkeep: Tower Defense trailer', src: 'crewkeep/video/crewkeep-trailer.mp4', poster: 'crewkeep/video/crewkeep-poster.webp', orient: 'portrait', href: 'crewkeep/', name: 'Crewkeep' },
-    'wrath-of-gnome': { title: 'Wrath of Gnome: Horde Survivor trailer', src: 'wrath-of-gnome/video/the-last-lawn.mp4', poster: 'wrath-of-gnome/video/the-last-lawn-poster.webp', orient: 'land', href: 'wrath-of-gnome/', name: 'Wrath of Gnome' },
+    'wrath-of-gnome': { title: 'Wrath of Gnome: Horde Survivor trailer', src: 'wrath-of-gnome/video/just-a-decoration.mp4', poster: 'wrath-of-gnome/video/just-a-decoration-poster.webp', orient: 'land', href: 'wrath-of-gnome/', name: 'Wrath of Gnome' },
     'void-chomp': { title: 'Void Chomp trailer', src: 'void-chomp/video/void-chomp-trailer.mp4', poster: 'void-chomp/video/void-chomp-poster.webp', orient: 'portrait', href: 'void-chomp/', name: 'Void Chomp' },
     'dent-collector': { title: 'Dent Collector trailer', src: 'dent-collector/video/dent-collector-trailer.mp4', poster: 'dent-collector/video/dent-collector-poster.webp', orient: 'land', href: 'dent-collector/', name: 'Dent Collector' },
     'squishy': { title: 'Squishy: Match Three Puzzle trailer', src: 'squishy/video/squishy-trailer.mp4', poster: 'squishy/video/squishy-poster.webp', orient: 'portrait', href: 'squishy/', name: 'Squishy' }
