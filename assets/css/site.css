@@ -621,3 +621,29 @@ html.modal-open{overflow:hidden}
 /* Wrath of Gnome: Horde Survivor (Dec 26, 2026) */
 .gc.wg{background:linear-gradient(180deg,#3a1a14,#1a1418)}
 @media (min-width:901px){.hero-rail{grid-template-columns:repeat(3,1fr)}}
+
+/* New GG Merch gallery on /store/ (Dec 26, 2026) */
+.new-merch{padding-top:90px}
+.mf-bar{display:flex;flex-wrap:wrap;gap:10px;margin:-16px 0 32px}
+.mf{font:600 14px/1 var(--body);color:var(--text);background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:999px;padding:11px 18px;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.mf span{color:var(--dim);margin-left:4px;font-weight:500}
+.mf:hover{border-color:rgba(184,241,58,.55)}
+.mf[aria-pressed="true"]{background:var(--lime);border-color:var(--lime);color:#10120A}
+.mf[aria-pressed="true"] span{color:#2a300f}
+.mp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.mp{border-radius:24px;background:var(--surface);border:1px solid var(--line);padding:12px 12px 20px;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+.mp[hidden]{display:none}
+.mp:hover{transform:translateY(-3px);border-color:rgba(184,241,58,.6)}
+.mp-img{position:relative;display:block;border-radius:16px;overflow:hidden;background:#fff;margin-bottom:18px}
+.mp-img img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.mp-badge{position:absolute;left:12px;top:12px;font:700 11.5px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;padding:8px 11px;border-radius:999px;background:#10120A;color:var(--lime);border:1px solid rgba(184,241,58,.45)}
+.mp-badge.mp-back{background:var(--lime);color:#10120A;border-color:var(--lime)}
+.mp-badge.mp-tee{background:#10120A;color:#fff;border-color:rgba(255,255,255,.35)}
+.mp-body{display:flex;flex-direction:column;flex:1;padding:0 8px}
+.mp h3{font-size:22px;line-height:1.2}
+.mp p{color:var(--muted);font-size:15px;margin-top:8px;flex:1}
+.mp-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.mp-price{font:800 26px/1 var(--display);color:var(--lime)}
+.mf-status{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:1100px){.mp-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.new-merch{padding-top:60px}.mp-grid{grid-template-columns:1fr;gap:16px}.mf-bar{margin:-8px 0 24px;gap:8px}.mf{padding:10px 14px;font-size:13.5px}.mp h3{font-size:20px}}
