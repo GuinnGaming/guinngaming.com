@@ -617,3 +617,7 @@ html.modal-open{overflow:hidden}
  .tmodal-in{padding:12px;border-radius:22px}
  .gc-cta .btn-trailer{justify-content:center}
 }
+
+/* Wrath of Gnome: Horde Survivor (Dec 26, 2026) */
+.gc.wg{background:linear-gradient(180deg,#3a1a14,#1a1418)}
+@media (min-width:901px){.hero-rail{grid-template-columns:repeat(3,1fr)}}

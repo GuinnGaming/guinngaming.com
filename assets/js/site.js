@@ -15,6 +15,15 @@
       icon: 'crewkeep/img/icon.webp', art: 'portrait',
       shots: ['crewkeep/img/shot-rescue.webp', 'crewkeep/img/shot-towers.webp']
     },
+    'wrath-of-gnome': {
+      name: 'Wrath of Gnome', chip: 'Closed testing · Coming soon to Google Play', dot: 'var(--sun)',
+      h1: 'Stay off<br><span class="hl">the grass.</span>',
+      lede: 'One angry garden gnome, garden tools gone wild, and a horde that wants the last lawn on the street. <strong>Wrath of Gnome: Horde Survivor</strong> is in closed testing now.',
+      trailer: 'wrath-of-gnome', cta: null, href: 'wrath-of-gnome/', explore: 'Explore Wrath of Gnome →',
+      meta: ['Free to play', 'Android', 'Closed testing now'],
+      icon: 'wrath-of-gnome/img/icon.webp', art: 'portrait',
+      shots: ['wrath-of-gnome/img/shot-horde.webp', 'wrath-of-gnome/img/shot-weapons.webp']
+    },
     'void-chomp': {
       name: 'Void Chomp', chip: 'Out now on Google Play', dot: 'var(--lime)',
       h1: 'Feed the<br><span class="hl">Void.</span>',
@@ -119,6 +128,7 @@
   /* ---------- Trailer lightbox ---------- */
   var TRAILERS = {
     'crewkeep': { title: 'Crewkeep: Tower Defense trailer', src: 'crewkeep/video/crewkeep-trailer.mp4', poster: 'crewkeep/video/crewkeep-poster.webp', orient: 'portrait', href: 'crewkeep/', name: 'Crewkeep' },
+    'wrath-of-gnome': { title: 'Wrath of Gnome: Horde Survivor trailer', src: 'wrath-of-gnome/video/the-last-lawn.mp4', poster: 'wrath-of-gnome/video/the-last-lawn-poster.webp', orient: 'land', href: 'wrath-of-gnome/', name: 'Wrath of Gnome' },
     'void-chomp': { title: 'Void Chomp trailer', src: 'void-chomp/video/void-chomp-trailer.mp4', poster: 'void-chomp/video/void-chomp-poster.webp', orient: 'portrait', href: 'void-chomp/', name: 'Void Chomp' },
     'dent-collector': { title: 'Dent Collector trailer', src: 'dent-collector/video/dent-collector-trailer.mp4', poster: 'dent-collector/video/dent-collector-poster.webp', orient: 'land', href: 'dent-collector/', name: 'Dent Collector' },
     'squishy': { title: 'Squishy: Match Three Puzzle trailer', src: 'squishy/video/squishy-trailer.mp4', poster: 'squishy/video/squishy-poster.webp', orient: 'portrait', href: 'squishy/', name: 'Squishy' }
