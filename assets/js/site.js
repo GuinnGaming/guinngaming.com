@@ -63,6 +63,16 @@
       meta: ['Free to play', 'Android', 'Ages 13+'],
       icon: 'glurbchop/img/icon.webp', art: 'wide',
       shots: ['glurbchop/img/feature.webp']
+    },
+    'wreckapult': {
+      name: 'Wreckapult', chip: 'In Development', dot: 'var(--violet2)',
+      h1: 'Aim.<br><span class="hl">Launch. Wreck.</span>',
+      lede: 'Aim, launch and smash through fortified worlds with upgradeable ammo and workshop gear. <strong>Wreckapult</strong> is in development.',
+      trailer: null, cta: null,
+      href: 'wreckapult/', explore: 'Take a peek →',
+      meta: ['Free to play', 'Android', 'In development'],
+      icon: 'wreckapult/img/icon.webp', art: 'wide',
+      shots: ['wreckapult/img/feature.webp']
     }
   };
   var PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>';

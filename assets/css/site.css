@@ -426,6 +426,7 @@ footer{background:#07070D;border-top:1px solid var(--line);padding:90px 0 40px}
 .soon-badge strong{font:800 20px/1.1 var(--display);color:var(--text)}
 .gc.ck{background:linear-gradient(180deg,#1d2340,#141826)}
 .gc.gb{background:linear-gradient(180deg,#261545,#16122a)}
+.gc.wp{background:linear-gradient(180deg,#3a1f12,#1a1216)}
 .hero-rail{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
 @media (max-width:640px){.trailer{border-radius:22px;padding:7px}.trailer video{border-radius:15px}.trailer.portrait{max-width:320px;border-radius:28px}.trailer.portrait video{border-radius:21px}}
 
