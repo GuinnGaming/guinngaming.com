@@ -826,3 +826,31 @@ footer li a:hover{color:#fff}
  .prose{padding:28px 22px;border-radius:18px}
  .prose.wrap{width:calc(100% - 32px)}
 }
+
+/* Join the test: three-step closed-testing flow */
+.join{position:relative;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-top:2px solid var(--accent,var(--sun));border-radius:20px;padding:36px 40px}
+.join::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(60% 80% at 0% 0%,color-mix(in srgb,var(--accent,var(--sun)) 16%,transparent),transparent 70%)}
+.join>*{position:relative}
+.join-head{display:flex;gap:20px;align-items:center}
+.join-icon{width:72px;height:72px;border-radius:18px;flex:none;box-shadow:0 12px 30px -12px #000,0 0 0 1px rgba(255,255,255,.12)}
+.join-head h2{font-size:clamp(26px,3vw,34px);line-height:1.1;margin:12px 0 8px}
+.join-head p{color:var(--muted);font-size:15.5px;line-height:1.65;max-width:60ch}
+.join-steps{list-style:none;counter-reset:j;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:30px 0 0;padding:0}
+.join-steps li{counter-increment:j;display:flex;flex-direction:column;gap:18px;padding:22px;border-radius:16px;background:rgba(255,255,255,.035);border:1px solid var(--line);transition:transform .18s,border-color .18s}
+.join-steps li:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--accent,var(--sun)) 45%,transparent)}
+.join-steps li::before{content:counter(j);width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font:700 16px/1 var(--display);color:var(--accent,var(--sun));background:color-mix(in srgb,var(--accent,var(--sun)) 14%,transparent);border:1px solid color-mix(in srgb,var(--accent,var(--sun)) 30%,transparent)}
+.join-steps li>div{display:flex;flex-direction:column;gap:6px;flex:1}
+.join-steps b{font:600 18px/1.3 var(--body)}
+.join-steps span{color:var(--muted);font-size:14.5px;line-height:1.55}
+.join-steps em{font-style:normal;color:#E5E3F0}
+.join-steps .btn{align-self:flex-start;white-space:normal;text-align:center;line-height:1.3}
+.join-note{margin:20px 0 0;color:var(--muted);font-size:14.5px;line-height:1.6;max-width:90ch}
+.join-discord{margin:10px 0 0;color:var(--muted);font-size:14.5px}
+.join-discord a{color:var(--lime);text-decoration:underline;text-underline-offset:3px}
+.join .join-fb{margin-top:18px}
+@media (max-width:900px){.join-steps{grid-template-columns:1fr;gap:12px}.join-steps li{display:grid;grid-template-columns:40px 1fr;gap:12px 14px}.join-steps li>div{grid-column:2}.join-steps .btn{grid-column:2;justify-self:start}}
+@media (max-width:600px){.join{padding:26px 20px}.join-head{align-items:flex-start;gap:14px}.join-icon{width:56px;height:56px;border-radius:14px}.join-steps .btn{width:100%}}
+
+/* Keep anchored sections clear of the sticky header (and game sub-nav) */
+section[id]{scroll-margin-top:88px}
+body:has(.subnav) section[id]{scroll-margin-top:150px}
